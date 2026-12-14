@@ -1,0 +1,1849 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Dr. Junaid Malik & Saima Zafar – Wedding Invitation</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Amiri&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+    />
+    <style>
+      :root {
+        --w: #6e1f2f;
+        --g: #c9a24b;
+        --g2: #e8d08a;
+        --iv: #fbf3e9;
+        color-scheme: light;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+        background: #f7e3e1;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        -webkit-tap-highlight-color: transparent;
+      }
+      body {
+        font:
+          400 13px/1.7 Montserrat,
+          system-ui,
+          sans-serif;
+        color: var(--w);
+        background: linear-gradient(#fbeaea, #f6dfde 45%, #fbeee4);
+        overflow-x: hidden;
+        min-height: 100vh;
+      }
+      body.lk {
+        overflow: hidden;
+        height: 100%;
+      }
+      h1,
+      h2,
+      h3,
+      .pf {
+        font-family: "Playfair Display", Georgia, serif;
+        font-weight: 400;
+      }
+      .em {
+        display: block;
+      }
+      .em svg {
+        width: 100%;
+        height: 100%;
+      }
+      #ld {
+        position: fixed;
+        inset: 0;
+        z-index: 40;
+        background: #f7e3e1;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 14px;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        transition: opacity 0.6s;
+      }
+      #ld i {
+        width: 30px;
+        height: 30px;
+        border: 2px solid #e8c9c9;
+        border-top-color: var(--g);
+        border-radius: 50%;
+        animation: sp 1s linear infinite;
+      }
+      @keyframes sp {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      .rw {
+        position: fixed;
+        z-index: 6;
+        pointer-events: none;
+        will-change: transform;
+      }
+      .rw.b {
+        z-index: 1;
+      }
+      .rw img {
+        width: 100%;
+        display: block;
+        animation: sw 6s ease-in-out infinite alternate;
+      }
+      .rw.b img {
+        filter: blur(3px);
+        opacity: 0.8;
+      }
+      @keyframes sw {
+        to {
+          transform: rotate(9deg) scale(1.05);
+        }
+      }
+      .gw {
+        position: fixed;
+        top: 0;
+        z-index: 7;
+        pointer-events: none;
+        transform-origin: 50% 0;
+        will-change: transform;
+      }
+      .gw img {
+        display: block;
+        transform-origin: 50% 0;
+        animation: gs 5s ease-in-out infinite alternate;
+      }
+      @keyframes gs {
+        from {
+          transform: rotate(-2.5deg);
+        }
+        to {
+          transform: rotate(2.5deg);
+        }
+      }
+      .an:not(.on) * {
+        animation-play-state: paused !important;
+      }
+      .h {
+        opacity: 0;
+        filter: blur(5px);
+        transform: translateY(8px);
+      }
+      .rv {
+        transition:
+          opacity 1s,
+          filter 1s,
+          transform 1s;
+      }
+      #bk {
+        position: fixed;
+        inset: 0;
+        z-index: 20;
+        display: grid;
+        place-items: center;
+        perspective: 1100px;
+        transition: opacity 0.8s;
+      }
+      #bk p {
+        position: absolute;
+        bottom: 13%;
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        animation: pu 1.8s ease-in-out infinite;
+        opacity: 0;
+      }
+      #bk.rd p {
+        opacity: 1;
+      }
+      @keyframes pu {
+        50% {
+          transform: scale(1.06);
+          opacity: 0.5;
+        }
+      }
+      .book {
+        width: min(62vw, 260px);
+        aspect-ratio: 3/4.2;
+        position: relative;
+        transform-style: preserve-3d;
+        transform: rotateY(-14deg) rotateX(5deg);
+        transition: transform 1.8s cubic-bezier(0.65, 0, 0.25, 1);
+        filter: drop-shadow(0 18px 18px rgba(80, 20, 30, 0.35));
+      }
+      .pgb {
+        position: absolute;
+        inset: 0;
+        background: var(--iv);
+        border-radius: 3px 8px 8px 3px;
+      }
+      .cv {
+        position: absolute;
+        inset: 0;
+        transform-origin: left;
+        transform-style: preserve-3d;
+        transition: transform 1.6s cubic-bezier(0.65, 0, 0.25, 1);
+      }
+      .f,
+      .k {
+        position: absolute;
+        inset: 0;
+        backface-visibility: hidden;
+        -webkit-backface-visibility: hidden;
+        border-radius: 3px 8px 8px 3px;
+      }
+      .f {
+        background: radial-gradient(
+          circle at 28% 18%,
+          #933247,
+          #6e1f2f 55%,
+          #45111d
+        );
+        display: grid;
+        place-items: center;
+      }
+      .f:before {
+        content: "";
+        position: absolute;
+        inset: 9px;
+        border: 2px solid var(--g);
+        border-radius: 2px;
+        box-shadow:
+          inset 0 0 0 4px #6e1f2f,
+          inset 0 0 0 5px var(--g2);
+      }
+      .f .em {
+        width: 54%;
+        filter: drop-shadow(0 0 6px rgba(232, 208, 138, 0.5));
+      }
+      .k {
+        transform: rotateY(180deg);
+        background: #f1e2cf;
+      }
+      #bk {
+        background: radial-gradient(
+          ellipse at 50% 52%,
+          #7a182c,
+          #430a17 62%,
+          #1d0309
+        );
+      }
+      .stg {
+        position: absolute;
+        inset: 0;
+        transform-origin: 50% 42%;
+        transition: transform 2.2s cubic-bezier(0.6, 0, 0.2, 1);
+      }
+      .cur {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 62%;
+        background: repeating-linear-gradient(
+          90deg,
+          #3a0813 0,
+          #93243c 8%,
+          #450c19 16%
+        );
+        transition: transform 2s cubic-bezier(0.65, 0, 0.25, 1);
+        box-shadow: inset -30px 0 50px rgba(0, 0, 0, 0.5);
+      }
+      .cur.l {
+        left: 0;
+        clip-path: polygon(0 0, 100% 0, 62% 38%, 30% 100%, 0 100%);
+      }
+      .cur.r {
+        right: 0;
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 70% 100%, 38% 38%);
+      }
+      .ch {
+        position: absolute;
+        top: 7%;
+        left: 50%;
+        width: 150px;
+        margin-left: -75px;
+        filter: drop-shadow(0 0 9px rgba(255, 200, 120, 0.7));
+      }
+      .cn {
+        position: absolute;
+        width: 56px;
+        bottom: 26%;
+        filter: drop-shadow(0 0 8px rgba(255, 200, 120, 0.6));
+      }
+      .cn.a {
+        left: 14px;
+      }
+      .cn.b {
+        right: 14px;
+      }
+      .fk {
+        animation: fk 1.8s ease-in-out infinite alternate;
+      }
+      @keyframes fk {
+        to {
+          opacity: 0.5;
+        }
+      }
+      .fr {
+        position: absolute;
+        animation: sw 6s ease-in-out infinite alternate;
+      }
+      .rg {
+        position: absolute;
+        left: 50%;
+        top: 44%;
+        width: 46px;
+        height: 46px;
+        margin: -23px;
+        border: 1.5px solid rgba(255, 225, 200, 0.85);
+        border-radius: 50%;
+        animation: rp 2.2s ease-out infinite;
+      }
+      @keyframes rp {
+        from {
+          transform: scale(0.6);
+          opacity: 1;
+        }
+        to {
+          transform: scale(1.7);
+          opacity: 0;
+        }
+      }
+      body #bk p {
+        bottom: 27%;
+        font:
+          400 27px "Playfair Display",
+          Georgia,
+          serif;
+        letter-spacing: 0.02em;
+        color: #f3dfc3;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+      }
+      body #bk p:before,
+      body #bk p:after {
+        content: "";
+        width: 150px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--g2), transparent);
+      }
+      .o .cur.l {
+        transform: translateX(-72%);
+      }
+      .o .cur.r {
+        transform: translateX(72%);
+      }
+      .o .stg {
+        transform: scale(1.9);
+      }
+      body #p1 {
+        background: radial-gradient(
+          ellipse at 50% 45%,
+          #7d1a2e,
+          #4a0e1b 60%,
+          #2a0610
+        );
+        color: #f3dfc3;
+        border-radius: 0 0 34px 34px;
+        overflow: hidden;
+        box-shadow: inset 0 0 90px rgba(0, 0, 0, 0.55);
+      }
+      body #p1:before {
+        content: "";
+        position: absolute;
+        inset: 84px 14px 26px;
+        border: 1px solid rgba(232, 208, 138, 0.45);
+        border-radius: 50% 50% 40px 40px/30% 30% 40px 40px;
+        pointer-events: none;
+      }
+      body #p1 h1 {
+        font:
+          400 min(13vw, 6.6svh)/1.1 "Great Vibes",
+          "Playfair Display",
+          cursive;
+        color: #f6e7d3;
+        margin: 1svh 0 0.6svh;
+      }
+      body #p1 .am {
+        font:
+          400 min(9vw, 4.6svh) "Playfair Display",
+          serif;
+        color: var(--g2);
+        font-style: normal;
+      }
+      body #p1 .sm {
+        font-size: 10px;
+        letter-spacing: 0.22em;
+        color: #e9cfae;
+      }
+      .az {
+        font:
+          400 min(8.5vw, 4.4svh)/1.4 Amiri,
+          "Playfair Display",
+          serif;
+        color: var(--g2);
+      }
+      .ln {
+        width: 90px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--g), transparent);
+        margin: 1.4svh 0;
+      }
+      body #p1 .iv {
+        font-size: 10px;
+        letter-spacing: 0.22em;
+        max-width: none;
+        margin-top: 3svh;
+        color: #e9cfae;
+      }
+      .sc2 {
+        margin-top: 3svh;
+        font-size: 10px;
+        letter-spacing: 0.25em;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        color: #e9cfae;
+      }
+      .sc2 i {
+        width: 1px;
+        height: 34px;
+        background: var(--g2);
+        animation: bn 1.6s ease-in-out infinite;
+      }
+      #main {
+        opacity: 0;
+        position: relative;
+        z-index: 3;
+      }
+      .o #main {
+        opacity: 1;
+        transition: opacity 1.2s 1.5s;
+      }
+      section {
+        position: relative;
+        text-align: center;
+        padding: 64px 22px 10px;
+      }
+      #p1 {
+        height: 100vh;
+        height: 100svh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 96px 26px 40px;
+      }
+      #p1 .em {
+        width: min(22vw, 11svh);
+        height: min(22vw, 11svh);
+        margin-bottom: 2svh;
+      }
+      .sm {
+        font-size: 11px;
+        letter-spacing: 0.2em;
+      }
+      #p1 h1 {
+        font-size: min(8.6vw, 4.4svh);
+        line-height: 1.15;
+        margin: 1.6svh 0;
+        min-height: 1.2em;
+        color: var(--w);
+      }
+      #p1 .am {
+        font-size: min(7vw, 3.6svh);
+        color: var(--g);
+        font-style: italic;
+      }
+      .lt {
+        display: inline-block;
+        white-space: pre;
+        animation: li 0.6s both;
+      }
+      @keyframes li {
+        from {
+          opacity: 0;
+          filter: blur(4px);
+          transform: translateY(3px);
+        }
+      }
+      #p1 .iv {
+        font-size: 12px;
+        max-width: 260px;
+        margin-top: 2.4svh;
+      }
+      .ar {
+        margin-top: 2.6svh;
+        width: 22px;
+        animation: bn 1.6s ease-in-out infinite;
+      }
+      @keyframes bn {
+        50% {
+          transform: translateY(8px);
+        }
+      }
+      h2 {
+        font-size: 27px;
+        margin-bottom: 6px;
+      }
+      .sub {
+        font-size: 12px;
+        opacity: 0.8;
+        margin-bottom: 22px;
+      }
+      .sw {
+        --p: 0;
+        position: relative;
+        width: min(82vw, 320px);
+        height: 370px;
+        margin: 0 auto;
+      }
+      .rod {
+        position: absolute;
+        inset: 0 0 auto;
+        height: 12px;
+        border-radius: 6px;
+        background: linear-gradient(#f3e0a2, #b08a35);
+        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+      }
+      .pp {
+        position: absolute;
+        top: 12px;
+        left: 5%;
+        right: 5%;
+        height: 250px;
+        background: linear-gradient(#fffaf2, #f7ead8);
+        clip-path: inset(0 0 calc((1 - var(--p)) * 100%) 0);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0;
+      }
+      .pp:before {
+        content: "";
+        position: absolute;
+        inset: 6px;
+        border: 1px solid var(--g);
+      }
+      .pp .em {
+        width: 42px;
+        height: 42px;
+      }
+      .pp b {
+        font:
+          600 26px/1.1 "Playfair Display",
+          serif;
+        margin-top: 2px;
+      }
+      .pp .sm {
+        font-size: 10px;
+      }
+      .pp img {
+        position: absolute;
+        width: 62px;
+      }
+      .ro,
+      .tw {
+        position: absolute;
+        transform: translateY(calc(var(--p) * 250px));
+      }
+      .ro {
+        top: 10px;
+        left: 2%;
+        right: 2%;
+        height: 22px;
+        border-radius: 11px;
+        background: linear-gradient(#f8ecd0, #d9bd78 45%, #9c7a30);
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25);
+      }
+      .tw {
+        top: 28px;
+        left: 50%;
+        width: 56px;
+        margin-left: -28px;
+        height: 110px;
+        touch-action: none;
+        cursor: grab;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .tw:before {
+        content: "";
+        width: 2px;
+        height: 34px;
+        background: var(--g);
+      }
+      .tw:after {
+        content: "";
+        width: 18px;
+        height: 44px;
+        border-radius: 9px 9px 3px 3px;
+        background: repeating-linear-gradient(
+          90deg,
+          #8a2a3d 0 2px,
+          #c9a24b 2px 4px
+        );
+        box-shadow: 0 4px 5px rgba(0, 0, 0, 0.25);
+      }
+      .fg {
+        position: absolute;
+        top: 84px;
+        font-size: 26px;
+        animation: fp 1.5s ease-in-out infinite;
+      }
+      @keyframes fp {
+        0% {
+          transform: translateY(0);
+        }
+        60% {
+          transform: translateY(28px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+      #cd {
+        font-size: 12.5px;
+        letter-spacing: 0.04em;
+        margin-top: 6px;
+        white-space: nowrap;
+      }
+      .bt {
+        display: inline-block;
+        margin: 10px 4px 0;
+        padding: 10px 20px;
+        border: 1px solid var(--g);
+        border-radius: 30px;
+        color: var(--w);
+        background: rgba(255, 255, 255, 0.55);
+        font:
+          500 12px Montserrat,
+          sans-serif;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      .bt.s {
+        background: var(--w);
+        color: var(--g2);
+        border-color: var(--w);
+      }
+      .cr {
+        position: relative;
+        height: 430px;
+        perspective: 900px;
+        touch-action: pan-y;
+        --W: min(68vw, 280px);
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      .cd {
+        position: absolute;
+        left: 50%;
+        top: 6px;
+        width: var(--W);
+        height: 410px;
+        margin-left: calc(var(--W) / -2);
+        transition:
+          transform 0.55s,
+          opacity 0.55s;
+        border-radius: 18px;
+        overflow: hidden;
+        background: var(--iv);
+        box-shadow: 0 14px 26px rgba(110, 31, 47, 0.28);
+        border: 1px solid var(--g);
+      }
+      .cd.sd .sc {
+        filter: blur(4px);
+      }
+      .sc {
+        position: absolute;
+        inset: 0;
+      }
+      .sc svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      .cd .tx {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 16px 16px 18px;
+        background: linear-gradient(transparent, rgba(251, 243, 233, 0.93) 28%);
+        text-align: left;
+      }
+      .tx .ic {
+        font-size: 24px;
+        display: inline-block;
+        animation: bn 2s ease-in-out infinite;
+      }
+      .tx h3 {
+        font-size: 22px;
+        margin: 0 0 6px;
+      }
+      .tx p {
+        font-size: 12px;
+        line-height: 1.55;
+      }
+      .dc {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 8px;
+        font-weight: 500;
+        font-size: 11.5px;
+      }
+      .dc i {
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        border: 1px solid var(--g);
+        flex: none;
+      }
+      .cd.cp .tx {
+        position: absolute;
+        inset: auto 0 0;
+        background: linear-gradient(transparent, rgba(30, 6, 12, 0.8) 35%);
+        color: #fff;
+        text-align: center;
+      }
+      .dt {
+        display: flex;
+        justify-content: center;
+        gap: 7px;
+        margin-top: 10px;
+      }
+      .dt i {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #d9b9b9;
+      }
+      .dt i.a {
+        background: var(--w);
+        width: 20px;
+        border-radius: 4px;
+      }
+      .rc {
+        position: relative;
+        margin: 0 auto;
+        width: min(86vw, 340px);
+        padding: 46px 22px;
+        border-radius: 20px;
+        background: radial-gradient(
+          circle at 30% 15%,
+          #8d2b40,
+          #6e1f2f 60%,
+          #47121e
+        );
+        color: var(--g2);
+        overflow: hidden;
+        box-shadow: 0 14px 28px rgba(110, 31, 47, 0.35);
+      }
+      .rc:before {
+        content: "";
+        position: absolute;
+        inset: 8px;
+        border: 1px solid var(--g);
+        border-radius: 14px;
+      }
+      .rc h2 {
+        color: #f4e2ae;
+      }
+      .rc p {
+        font-size: 12.5px;
+      }
+      .rc .fl {
+        position: absolute;
+        width: 90px;
+        transform: scale(0) rotate(-40deg);
+        transition: transform 1.5s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+      }
+      .rc.on .fl {
+        transform: scale(1) rotate(0);
+      }
+      .rc .fl.a {
+        left: -22px;
+        top: -22px;
+      }
+      .rc .fl.b {
+        right: -22px;
+        bottom: -22px;
+      }
+      .sp {
+        position: absolute;
+        width: 4px;
+        height: 4px;
+        background: #fff1b8;
+        border-radius: 50%;
+        animation: tw 2.4s ease-in-out infinite;
+      }
+      @keyframes tw {
+        50% {
+          transform: scale(2.4);
+          opacity: 0.2;
+        }
+      }
+      .mp {
+        display: block;
+        position: relative;
+        margin: 0 auto;
+        width: min(86vw, 340px);
+        height: 210px;
+        border-radius: 18px;
+        overflow: hidden;
+        border: 1px solid var(--g);
+        box-shadow: 0 10px 22px rgba(110, 31, 47, 0.2);
+        background: #efe7d6;
+      }
+      .mp svg {
+        width: 100%;
+        height: 100%;
+      }
+      .rt {
+        stroke-dasharray: 420;
+        stroke-dashoffset: 420;
+        animation: dr 3.2s ease-in-out infinite;
+      }
+      @keyframes dr {
+        60%,
+        100% {
+          stroke-dashoffset: 0;
+        }
+      }
+      .pn {
+        animation: bn 1.4s ease-in-out infinite;
+      }
+      .pt {
+        position: fixed;
+        z-index: 30;
+        border-radius: 60% 0 60% 0;
+        pointer-events: none;
+        animation-fill-mode: forwards;
+        will-change: transform;
+      }
+      .fa {
+        animation-name: fa;
+        animation-timing-function: linear;
+      }
+      @keyframes fa {
+        to {
+          transform: translate(var(--x), 112vh) rotate(var(--r));
+        }
+      }
+      .bu {
+        animation-name: bu;
+        animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+      }
+      @keyframes bu {
+        40% {
+          transform: translate(calc(var(--x) * 0.7), -30vh)
+            rotate(calc(var(--r) * 0.5));
+        }
+        to {
+          transform: translate(var(--x), 38vh) rotate(var(--r));
+          opacity: 0;
+        }
+      }
+      footer {
+        padding: 64px 26px 90px;
+        text-align: center;
+        position: relative;
+      }
+      footer .em {
+        width: 64px;
+        height: 64px;
+        margin: 0 auto 12px;
+      }
+      footer h2 {
+        font-size: 25px;
+      }
+      footer p {
+        font-size: 12.5px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body class="lk">
+    <div id="ld"><i></i>Preparing your invitation…</div>
+    <div id="rl"></div>
+    <div id="bk">
+      <div class="stg">
+        <div class="cur l"></div>
+        <div class="cur r"></div>
+        <i class="rg"></i
+        ><svg class="ch" viewBox="0 0 120 150">
+          <g stroke="#e8c892" fill="none" stroke-width="1.3">
+            <path
+              d="M60 0V30M20 70Q60 100 100 70M30 52Q60 74 90 52M60 30Q40 40 30 52M60 30Q80 40 90 52M20 70Q16 86 22 96M100 70Q104 86 98 96M60 84V112"
+            />
+          </g>
+          <path
+            d="M30 80v14M42 86v18M54 90v20M66 90v20M78 86v18M90 80v14"
+            stroke="#fde9c4"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+          <g fill="#ffd98a" class="fk">
+            <circle cx="20" cy="66" r="3" />
+            <circle cx="100" cy="66" r="3" />
+            <circle cx="30" cy="48" r="3" />
+            <circle cx="90" cy="48" r="3" />
+            <circle cx="60" cy="26" r="3" />
+          </g></svg
+        ><svg class="cn a" viewBox="0 0 70 130">
+          <g stroke="#e8c892" fill="none" stroke-width="2">
+            <path
+              d="M35 40V122M24 122H46M35 70C20 70 12 62 12 46M35 70C50 70 58 62 58 46"
+            />
+          </g>
+          <g fill="rgba(255,235,200,.35)" stroke="#f1d9a8">
+            <rect x="6" y="22" width="12" height="24" rx="5" />
+            <rect x="52" y="22" width="12" height="24" rx="5" />
+          </g>
+          <g fill="#ffd98a" class="fk">
+            <circle cx="12" cy="30" r="3" />
+            <circle cx="58" cy="30" r="3" />
+          </g></svg
+        ><svg class="cn b" viewBox="0 0 70 130">
+          <g stroke="#e8c892" fill="none" stroke-width="2">
+            <path
+              d="M35 40V122M24 122H46M35 70C20 70 12 62 12 46M35 70C50 70 58 62 58 46"
+            />
+          </g>
+          <g fill="rgba(255,235,200,.35)" stroke="#f1d9a8">
+            <rect x="6" y="22" width="12" height="24" rx="5" />
+            <rect x="52" y="22" width="12" height="24" rx="5" />
+          </g>
+          <g fill="#ffd98a" class="fk">
+            <circle cx="12" cy="30" r="3" />
+            <circle cx="58" cy="30" r="3" />
+          </g>
+        </svg>
+      </div>
+      <p>tap to open</p>
+    </div>
+    <main id="main">
+      <section id="p1">
+        <div class="az h rv">بِسْمِ ٱللَّهِ</div>
+        <div class="ln h rv"></div>
+        <div class="sm h rv">WE REQUEST YOUR PRESENCE</div>
+        <h1 id="gn"></h1>
+        <div class="sm h rv" id="dl">
+          SON OF Mr. NAIMUDDIN<br /><span
+            style="letter-spacing: 0.08em; font-size: 12px"
+            >Grandson of Haji Mehar Ilahi · Dasna (Ghaziabad)</span
+          >
+        </div>
+        <div class="am h rv">&amp;</div>
+        <h1 id="bn"></h1>
+        <div class="sm h rv">
+          DAUGHTER OF<br /><span style="letter-spacing: 0.08em; font-size: 12px"
+            >Mrs. &amp; Mr. Mohd. Zafar · Aligarh</span
+          >
+        </div>
+        <div class="iv h rv">AS THEY BEGIN THEIR FOREVER.</div>
+        <div class="sc2 h rv">SCROLL<i></i></div>
+      </section>
+      <section id="sd" class="an">
+        <h2 class="h rv">Save the Date</h2>
+        <p class="sub h rv">Pull the tassel to unroll</p>
+        <div class="sw" id="sw">
+          <div class="rod"></div>
+          <div class="pp" id="pp">
+            <span class="em"></span>
+            <div class="sm">TUESDAY</div>
+            <b>29</b>
+            <div class="pf" style="font-size: 17px">December 2026</div>
+            <div class="sm" style="margin-top: 4px">6:00 PM</div>
+          </div>
+          <div class="ro"></div>
+          <div class="tw" id="tw"><span class="fg" id="fg">👆</span></div>
+        </div>
+        <div id="cd"></div>
+        <a class="bt s" id="cal" target="_blank" rel="noopener"
+          >Add to calendar</a
+        >
+      </section>
+      <section id="fs" class="an">
+        <h2 class="h rv">Programme</h2>
+        <p class="sub h rv">Tuesday, 29th December 2026 · swipe for timings</p>
+        <div class="cr" id="c1"></div>
+        <div class="dt" id="d1"></div>
+      </section>
+      <section id="st" class="an">
+        <h2 class="h rv">Our Story</h2>
+        <p class="sub h rv">Little chapters, illustrated</p>
+        <div class="cr" id="c2"></div>
+        <div class="dt" id="d2"></div>
+      </section>
+      <section id="rp" class="an">
+        <div class="rc" id="rcd">
+          <i class="sps"></i>
+          <h2 class="h rv">With Best Compliments</h2>
+          <p
+            class="h rv pf"
+            style="font-size: 19px; margin: 16px 0 4px; color: #fff1c8"
+          >
+            All Relatives &amp; Friends
+          </p>
+          <p class="h rv" style="margin-top: 12px">R.S.V.P. : Aap Aur Hum</p>
+          <p class="h rv" style="opacity: 0.8">
+            Please treat this card as a personal invitation.
+          </p>
+        </div>
+      </section>
+      <section id="lc" class="an">
+        <h2 class="h rv">Location</h2>
+        <p class="sub h rv">
+          Grand Paradise, Near Khereshwar Mandir, Khair Road, Aligarh
+        </p>
+        <a class="mp" id="mp" target="_blank" rel="noopener"
+          ><svg viewBox="0 0 340 210">
+            <rect width="340" height="210" fill="#efe7d6" />
+            <path
+              d="M0 150C80 130 120 190 200 150S300 90 340 110"
+              stroke="#fff"
+              stroke-width="16"
+              fill="none"
+            />
+            <path
+              d="M60 0C70 60 130 80 160 210"
+              stroke="#fff"
+              stroke-width="10"
+              fill="none"
+            />
+            <rect
+              x="215"
+              y="20"
+              width="90"
+              height="50"
+              rx="10"
+              fill="#cfe3c2"
+            />
+            <rect
+              x="20"
+              y="120"
+              width="60"
+              height="60"
+              rx="10"
+              fill="#cfe3c2"
+            />
+            <path
+              class="rt"
+              d="M40 195C80 150 120 175 165 140S250 110 262 62"
+              stroke="#6e1f2f"
+              stroke-width="4"
+              stroke-linecap="round"
+              stroke-dasharray="420"
+              fill="none"
+            />
+            <circle cx="40" cy="195" r="6" fill="#6e1f2f" />
+            <g class="pn">
+              <path
+                d="M262 62c-14-18-26-28-26-40a26 26 0 0152 0c0 12-12 22-26 40z"
+                fill="#c2415b"
+                transform="translate(0 -6)"
+              />
+              <circle cx="262" cy="16" r="9" fill="#fff" />
+            </g></svg
+        ></a>
+        <a class="bt s" id="dr" target="_blank" rel="noopener">Get directions</a
+        ><a class="bt" id="cp">Copy address</a>
+      </section>
+      <footer class="an">
+        <span class="em" id="fe"></span>
+        <h2 class="h rv">We can’t wait to celebrate with you</h2>
+        <p class="h rv">
+          With love, the families of<br /><b
+            class="pf"
+            style="font-size: 17px; font-weight: 400"
+            >Dr. Junaid Malik &amp; Saima Zafar</b
+          >
+        </p>
+        <p class="h rv" style="font-size: 11.5px; opacity: 0.8">
+          From: Haji Mehar Ilahi s/o Late Haji Abdul Majeed<br />H.N. 255, Ward
+          No-11, Dasna, Ghaziabad (UP)
+        </p>
+        <a class="bt h rv" href="tel:9311354565">9311354565</a
+        ><a class="bt h rv" href="tel:9311879393">9311879393</a
+        ><a class="bt h rv" href="tel:9350307229">9350307229</a>
+        <p
+          class="h rv"
+          style="font-size: 10.5px; opacity: 0.65; margin-top: 18px"
+        >
+          Firm: Force Lock India · Icon Locks &amp; Hardware
+        </p>
+      </footer>
+    </main>
+    <script>
+      const $ = (s, r = document) => r.querySelector(s),
+        $$ = (s, r = document) => [...r.querySelectorAll(s)],
+        sl = (t) => new Promise((r) => setTimeout(r, t));
+      const CF = {
+        maps:
+          "https://www.google.com/maps/search/?api=1&query=" +
+          encodeURIComponent(
+            "Grand Paradise, Near Khereshwar Mandir, Khair Road, Aligarh",
+          ),
+        addr: "Grand Paradise, Near Khereshwar Mandir, Khair Road, Aligarh",
+        when: new Date("2026-12-29T18:00:00+05:30"),
+      };
+      $("#mp").href = CF.maps;
+      $("#dr").href =
+        "https://www.google.com/maps/dir/?api=1&destination=" +
+        encodeURIComponent(CF.addr);
+      $("#cal").href =
+        "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" +
+        encodeURIComponent("Wedding of Dr. Junaid Malik & Saima Zafar") +
+        "&dates=20261229T123000Z/20261229T170000Z&location=" +
+        encodeURIComponent(CF.addr);
+      $("#cp").onclick = async (e) => {
+        try {
+          await navigator.clipboard.writeText(CF.addr);
+        } catch (_) {
+          const t = document.createElement("textarea");
+          t.value = CF.addr;
+          document.body.appendChild(t);
+          t.select();
+          document.execCommand("copy");
+          t.remove();
+        }
+        e.target.textContent = "Address copied";
+      };
+      /* emblem */
+      const EM = () => {
+        let p = "";
+        for (let i = 0; i < 8; i++)
+          p += `<ellipse cx="50" cy="25" rx="5" ry="12" transform="rotate(${i * 45} 50 50)"/>`;
+        return `<svg viewBox="0 0 100 100"><g fill="none" stroke="#c9a24b"><circle cx="50" cy="50" r="47" stroke-width="2.5"/><circle cx="50" cy="50" r="42" stroke-width=".8" stroke-dasharray="1.5 3"/></g><g fill="#c9a24b" opacity=".85">${p}</g><circle cx="50" cy="50" r="19" fill="#6e1f2f" stroke="#c9a24b" stroke-width="1.5"/><text x="50" y="56" text-anchor="middle" font-family="Playfair Display,serif" font-size="16" fill="#e8d08a">J&amp;S</text></svg>`;
+      };
+      $$(".em").forEach((e) => (e.innerHTML = EM()));
+      /* pre-rendered art */
+      function rose(s, a, b) {
+        const k = document.createElement("canvas");
+        k.width = k.height = s;
+        const x = k.getContext("2d"),
+          c = s / 2;
+        x.fillStyle = "#4f7a46";
+        [0, 2, 4].forEach((i) => {
+          x.save();
+          x.translate(c, c);
+          x.rotate(i * 1.1 + 0.5);
+          x.beginPath();
+          x.ellipse(s * 0.34, 0, s * 0.16, s * 0.06, 0, 0, 7);
+          x.fill();
+          x.restore();
+        });
+        [
+          [0.27, 8, 0.21],
+          [0.19, 6, 0.17],
+          [0.11, 5, 0.13],
+          [0.03, 4, 0.09],
+        ].forEach(([r, n, w], j) => {
+          for (let i = 0; i < n; i++) {
+            const t = (i / n) * 6.283 + j * 0.7,
+              px = c + Math.cos(t) * r * s,
+              py = c + Math.sin(t) * r * s,
+              g = x.createRadialGradient(px, py, 0, px, py, w * s);
+            g.addColorStop(0, b);
+            g.addColorStop(1, a);
+            x.fillStyle = g;
+            x.strokeStyle = "rgba(60,0,20,.35)";
+            x.lineWidth = 1;
+            x.beginPath();
+            x.arc(px, py, w * s, 0, 7);
+            x.fill();
+            x.stroke();
+          }
+        });
+        return k.toDataURL();
+      }
+      function gar(h) {
+        const k = document.createElement("canvas");
+        k.width = 30;
+        k.height = h;
+        const x = k.getContext("2d");
+        x.strokeStyle = "#7a5a2a";
+        x.beginPath();
+        x.moveTo(15, 0);
+        x.lineTo(15, h);
+        x.stroke();
+        for (let y = 6; y < h; y += 11) {
+          const o = y % 22 < 11,
+            g = x.createRadialGradient(15, y, 1, 15, y, 8);
+          g.addColorStop(0, o ? "#ffd34d" : "#ffb347");
+          g.addColorStop(1, o ? "#f59e0b" : "#e8710a");
+          x.fillStyle = g;
+          x.beginPath();
+          x.arc(15 + Math.sin(y / 9) * 3, y, 8, 0, 7);
+          x.fill();
+        }
+        return k.toDataURL();
+      }
+      const RP = rose(220, "#d4506b", "#f9c3cf"),
+        RW = rose(220, "#8a2236", "#d4506b");
+      const RL = [
+        [RP, "left:-44px;top:80px", 120, 0.1, 0],
+        [RW, "right:-50px;top:170px", 130, 0.16, 0],
+        [RP, "left:-58px;bottom:10px", 150, -0.08, 0],
+        [RW, "right:-44px;bottom:-30px", 130, -0.12, 0],
+        [RP, "right:-20px;top:46%", 90, 0.05, 1],
+        [RW, "left:-34px;top:52%", 84, -0.05, 1],
+      ];
+      let H = "";
+      RL.forEach(
+        (r) =>
+          (H += `<div class="rw${r[4] ? " b" : ""}" data-s="${r[3]}" style="${r[1]};width:${r[2]}px"><img src="${r[0]}" alt=""></div>`),
+      );
+      [
+        [6, 150],
+        [24, 95],
+        [44, 190],
+        [66, 120],
+        [86, 170],
+      ].forEach(
+        (g) =>
+          (H += `<div class="gw" style="left:${g[0]}%"><img src="${gar(g[1])}" alt=""></div>`),
+      );
+      $("#rl").innerHTML = H;
+      $("#bk .stg").insertAdjacentHTML(
+        "beforeend",
+        `<img class="fr" src="${RW}" style="left:-60px;bottom:-34px;width:220px" alt=""><img class="fr" src="${RP}" style="left:40px;bottom:-50px;width:150px" alt=""><img class="fr" src="${RW}" style="right:-50px;bottom:-30px;width:190px" alt=""><img class="fr" src="${RP}" style="right:60px;bottom:-56px;width:130px" alt="">`,
+      );
+      $$(".rc").forEach((r) => {
+        r.insertAdjacentHTML(
+          "beforeend",
+          `<img class="fl a" src="${RP}" alt=""><img class="fl b" src="${RW}" alt="">`,
+        );
+        for (let i = 0; i < 14; i++)
+          r.insertAdjacentHTML(
+            "beforeend",
+            `<i class="sp" style="left:${8 + Math.random() * 84}%;top:${8 + Math.random() * 84}%;animation-delay:${Math.random() * 2.4}s"></i>`,
+          );
+      });
+      $("#pp").insertAdjacentHTML(
+        "beforeend",
+        `<img src="${RP}" style="left:-18px;top:-18px" alt=""><img src="${RW}" style="right:-18px;bottom:-18px" alt="">`,
+      );
+      /* illustrated scenes */
+      const S = (a, b, x) =>
+        `<div class="sc"><svg viewBox="0 0 300 410" preserveAspectRatio="xMidYMid slice"><rect width="300" height="410" fill="${a}"/><circle cx="60" cy="90" r="130" fill="${b}" opacity=".5"/><circle cx="270" cy="230" r="150" fill="${b}" opacity=".35"/>${x}</svg></div>`;
+      const fg = (x, y, c, f = 1) =>
+        `<g transform="translate(${x} ${y}) scale(${f})"><circle cy="-52" r="11" fill="#f1c9a5"/><path d="M0-40L-24 24L24 24Z" fill="${c}"/><path d="M-6-34L-30-58M6-34L28-50" stroke="#f1c9a5" stroke-width="5" stroke-linecap="round"/></g>`;
+      const fl = (x, y, r, c) =>
+        `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x}" cy="${y}" r="${r * 0.4}" fill="#fff" opacity=".3"/>`;
+      const ht = (x, y, s = 1) =>
+        `<path d="M0 0c-10-14-30-4-18 12L0 34 18 12C30-4 10-14 0 0Z" fill="#e35d7a" transform="translate(${x} ${y}) scale(${s})"/>`;
+      const hand = `<g fill="#f1c9a5"><rect x="105" y="170" width="90" height="110" rx="34"/>${[0, 1, 2, 3].map((i) => `<rect x="${105 + i * 23}" y="${92 + (i % 3 == 1 ? -12 : 0) + (i == 3 ? 14 : 0)}" width="21" height="100" rx="10"/>`).join("")}</g><g fill="#7a3b1a">${[0, 1, 2, 3].map((i) => `<circle cx="${116 + i * 23}" cy="${130 + i * 4}" r="3.5"/>`).join("")}<circle cx="150" cy="225" r="14" fill="none" stroke="#7a3b1a" stroke-width="3"/><circle cx="150" cy="225" r="5"/><path d="M118 250q32 22 64 0" stroke="#7a3b1a" stroke-width="3" fill="none"/></g>`;
+      const arch = `<path d="M70 360V190a80 80 0 01160 0V360" fill="none" stroke="#e8d08a" stroke-width="9"/>${[100, 130, 150, 170, 200].map((x, i) => fl(x, 150 + Math.abs(i - 2) * -0 + (i % 2) * 14, 7, "#ff9f1c")).join("")}`;
+      const SC = {
+        me: S("#2f6b3a", "#9ad98f", hand),
+        ha: S(
+          "#e8a60f",
+          "#ffe27a",
+          [
+            [70, 120],
+            [140, 90],
+            [220, 130],
+            [100, 230],
+            [190, 260],
+            [240, 330],
+            [60, 330],
+            [150, 170],
+          ]
+            .map((p, i) =>
+              fl(p[0], p[1], 26 + (i % 3) * 6, i % 2 ? "#ff9f1c" : "#ffd23f"),
+            )
+            .join(""),
+        ),
+        sa: S(
+          "#4b2a6b",
+          "#e86aa8",
+          fg(105, 320, "#ff6fb1") +
+            fg(195, 320, "#ffd166", 0.9) +
+            '<text x="40" y="120" font-size="38" fill="#ffe9a0">♪</text><text x="220" y="90" font-size="30" fill="#ffe9a0">♫</text><circle cx="150" cy="60" r="22" fill="#ffd1ec" opacity=".6"/>',
+        ),
+        ni: S(
+          "#7a1a2c",
+          "#e0b04a",
+          arch +
+            `<circle cx="150" cy="290" r="16" fill="none" stroke="#e8d08a" stroke-width="5"/><circle cx="150" cy="268" r="6" fill="#fff"/>`,
+        ),
+        s1: S(
+          "#f3c6cf",
+          "#fff0e6",
+          fg(112, 310, "#6e1f2f") +
+            fg(190, 310, "#c9a24b") +
+            ht(140, 120) +
+            ht(190, 80, 0.6),
+        ),
+        s2: S(
+          "#e9d5f0",
+          "#fff0f6",
+          '<circle cx="150" cy="230" r="46" fill="none" stroke="#c9a24b" stroke-width="12"/><path d="M150 170l22-26h-44z" fill="#9ad7f2" stroke="#fff" stroke-width="3"/>' +
+            ht(60, 80, 0.7) +
+            ht(230, 330, 0.7),
+        ),
+        s3: S(
+          "#f9e2c4",
+          "#ffd9d9",
+          fg(90, 320, "#2f6b3a", 0.9) +
+            fg(150, 320, "#6e1f2f") +
+            fg(210, 320, "#c2415b", 0.9) +
+            fg(120, 330, "#e8a60f", 0.55) +
+            ht(150, 100),
+        ),
+        s4: S(
+          "#cfd9f4",
+          "#f6dbe6",
+          '<path d="M200 70a50 50 0 100 70a38 38 0 010-70z" fill="#fff3c4"/>' +
+            [
+              [60, 90],
+              [110, 140],
+              [240, 200],
+              [70, 260],
+              [220, 300],
+            ]
+              .map(
+                (p) =>
+                  `<text x="${p[0]}" y="${p[1]}" font-size="26" fill="#c9a24b">✦</text>`,
+              )
+              .join("") +
+            fg(130, 330, "#6e1f2f") +
+            fg(176, 330, "#c9a24b"),
+        ),
+        s5: S(
+          "#fbe3c8",
+          "#f6b3c0",
+          arch +
+            fg(130, 350, "#6e1f2f", 0.8) +
+            fg(172, 350, "#c9a24b", 0.8) +
+            ht(60, 80, 0.6) +
+            ht(220, 100, 0.6),
+        ),
+      };
+      const V = "Grand Paradise, Khair Road, Aligarh",
+        D = "Tuesday, 29 December 2026";
+      const FN = [
+        [
+          "🎊",
+          "Reception of Barat",
+          "sa",
+          D,
+          "6:00 PM",
+          V,
+          "Festive · red & gold",
+          "linear-gradient(90deg,#b3202f 50%,#c9a24b 50%)",
+        ],
+        [
+          "🍽️",
+          "Dinner",
+          "ha",
+          D,
+          "6:00 PM",
+          V,
+          "Feast with family & friends",
+          "linear-gradient(90deg,#e8a60f 50%,#c9a24b 50%)",
+        ],
+        [
+          "💍",
+          "Nikah",
+          "ni",
+          D,
+          "8:00 PM",
+          V,
+          "Red & gold",
+          "linear-gradient(90deg,#7a1a2c 50%,#c9a24b 50%)",
+        ],
+        [
+          "🌹",
+          "Rukhsati",
+          "s5",
+          D,
+          "10:00 PM",
+          V,
+          "A tearful farewell",
+          "linear-gradient(90deg,#c2415b 50%,#f3c6cf 50%)",
+        ],
+      ];
+      $("#c1").innerHTML = FN.map(
+        (f) =>
+          `<div class="cd">${SC[f[2]]}<div class="tx"><span class="ic">${f[0]}</span><h3>${f[1]}</h3><p>📅 ${f[3]}<br>⏰ ${f[4]}<br>📍 ${f[5]}</p><div class="dc"><i style="background:${f[7]}"></i>${f[6]}</div></div></div>`,
+      ).join("");
+      const ST = [
+        ["s1", "Where it all began"],
+        ["s2", "A promise made"],
+        ["s3", "Blessings of our families"],
+        ["s4", "Little moments, big joy"],
+        ["s5", "Forever begins"],
+      ];
+      $("#c2").innerHTML = ST.map(
+        (s) =>
+          `<div class="cd cp">${SC[s[0]]}<div class="tx"><h3>${s[1]}</h3></div></div>`,
+      ).join("");
+      /* carousel */
+      function car(el, dt) {
+        const c = [...el.children],
+          n = c.length;
+        let i = 0,
+          x0 = null;
+        dt.innerHTML = c.map(() => "<i></i>").join("");
+        function u() {
+          const W = c[0].offsetWidth;
+          c.forEach((e, k) => {
+            let d = (k - i + n) % n;
+            if (d > n / 2) d -= n;
+            const a = Math.abs(d);
+            e.style.transform = `translateX(${d * W * 0.62}px) translateZ(${-a * 110}px) rotateY(${-d * 26}deg) scale(${1 - 0.08 * a})`;
+            e.style.opacity = a > 1 ? 0 : a ? 0.9 : 1;
+            e.style.zIndex = 9 - a;
+            e.style.pointerEvents = a ? "none" : "auto";
+            e.classList.toggle("sd", a == 1);
+          });
+          [...dt.children].forEach((b, k) => b.classList.toggle("a", k == i));
+        }
+        el.onpointerdown = (e) => {
+          x0 = e.clientX;
+        };
+        el.onpointercancel = () => (x0 = null);
+        el.onpointerup = (e) => {
+          if (x0 == null) return;
+          const dx = e.clientX - x0;
+          x0 = null;
+          if (Math.abs(dx) > 30) {
+            i = (i + (dx < 0 ? 1 : n - 1)) % n;
+            u();
+          }
+        };
+        addEventListener("resize", u);
+        u();
+        return u;
+      }
+      car($("#c1"), $("#d1"));
+      car($("#c2"), $("#d2"));
+      /* petals */
+      function petals(n, bu) {
+        for (let i = 0; i < n; i++) {
+          const p = document.createElement("i"),
+            s = 8 + Math.random() * 10;
+          p.className = "pt " + (bu ? "bu" : "fa");
+          p.style.cssText = `left:${bu ? 50 : Math.random() * 100}%;top:${bu ? 60 : -5}%;width:${s}px;height:${s * 1.3}px;background:${["#e58aa0", "#f6b3c0", "#c2415b", "#e8d08a", "#fff"][i % 5]};--x:${(Math.random() - 0.5) * (bu ? 300 : 120)}px;--r:${Math.random() * 720}deg;animation-duration:${bu ? 1.8 + Math.random() : 4 + Math.random() * 4}s;animation-delay:${bu ? 0 : Math.random() * 2}s`;
+          document.body.appendChild(p);
+          setTimeout(() => p.remove(), 9500);
+        }
+      }
+      /* scroll rod */
+      const sw = $("#sw"),
+        tw = $("#tw");
+      let p = 0,
+        done = 0,
+        y0 = null,
+        mv = 0;
+      const sp = (v) => {
+        p = Math.max(0, Math.min(1, v));
+        sw.style.setProperty("--p", p);
+      };
+      function fin() {
+        if (done) return;
+        done = 1;
+        $("#fg")?.remove();
+        const t0 = performance.now(),
+          p0 = p;
+        (function f(t) {
+          const k = Math.min(1, (t - t0) / 800);
+          sp(p0 + (1 - p0) * k);
+          k < 1 ? requestAnimationFrame(f) : petals(46, 1);
+        })(t0);
+      }
+      tw.onpointerdown = (e) => {
+        if (done) return;
+        tw.setPointerCapture(e.pointerId);
+        y0 = e.clientY;
+        mv = 0;
+        $("#fg")?.remove();
+      };
+      tw.onpointermove = (e) => {
+        if (y0 == null || done) return;
+        const d = e.clientY - y0;
+        if (Math.abs(d) > 4) mv = 1;
+        sp(d / 250);
+      };
+      tw.onpointerup = () => {
+        if (done || y0 == null) return;
+        y0 = null;
+        if (!mv || p > 0.5) fin();
+        else sp(0);
+      };
+      /* countdown */
+      setInterval(() => {
+        if (!$("#sd").classList.contains("on")) return;
+        let d = Math.max(0, CF.when - Date.now());
+        const f = (n, l) => String(n).padStart(2, "0") + l;
+        $("#cd").textContent =
+          `${Math.floor(d / 864e5)} days · ${f(Math.floor(d / 36e5) % 24, " hrs")} · ${f(Math.floor(d / 6e4) % 60, " min")} · ${f(Math.floor(d / 1e3) % 60, " sec")}`;
+      }, 1000);
+      /* reveal + pause off-screen */
+      const io = new IntersectionObserver(
+        (es) =>
+          es.forEach((x) => {
+            const t = x.target;
+            t.classList.toggle("on", x.isIntersecting);
+            if (x.isIntersecting)
+              $$(".h", t).forEach((el, i) =>
+                setTimeout(() => el.classList.remove("h"), i * 130),
+              );
+          }),
+        { threshold: 0.2 },
+      );
+      $$(".an").forEach((s) => io.observe(s));
+      /* parallax + garland swing */
+      let ly = scrollY,
+        ang = 0,
+        tk = 0,
+        rr = 0;
+      const rws = $$(".rw"),
+        gws = $$(".gw");
+      function fr() {
+        tk = 0;
+        const y = scrollY,
+          v = y - ly;
+        ly = y;
+        ang += (-v * 0.5 - ang) * 0.12;
+        rws.forEach(
+          (r) =>
+            (r.style.transform = `translate3d(0,${y * r.dataset.s * -1}px,0)`),
+        );
+        gws.forEach(
+          (g, i) => (g.style.transform = `rotate(${ang * (1 + i * 0.12)}deg)`),
+        );
+        if (Math.abs(ang) > 0.05 || Math.abs(v) > 0.1)
+          tk = requestAnimationFrame(fr);
+      }
+      addEventListener(
+        "scroll",
+        () => {
+          if (!tk) tk = requestAnimationFrame(fr);
+        },
+        { passive: true },
+      );
+      /* loader */
+      let ready = 0,
+        opened = 0;
+      Promise.all([
+        Promise.race([document.fonts.ready, sl(4000)]),
+        ...$$("img").map((i) => (i.decode ? i.decode().catch(() => 0) : 0)),
+      ]).then(() => {
+        ready = 1;
+        $("#ld").style.opacity = 0;
+        setTimeout(() => $("#ld").remove(), 650);
+        $("#bk").classList.add("rd");
+      });
+      const ty = (el, t, d = 70) =>
+        new Promise((r) => {
+          let i = 0;
+          (function n() {
+            if (i >= t.length) return r();
+            const s = document.createElement("span");
+            s.textContent = t[i++];
+            s.className = "lt";
+            el.appendChild(s);
+            setTimeout(n, d);
+          })();
+        });
+      $("#bk").onclick = async () => {
+        if (!ready || opened) return;
+        opened = 1;
+        $("#bk p").style.display = "none";
+        document.body.classList.add("o");
+        setTimeout(() => petals(28), 900);
+        setTimeout(() => {
+          $("#bk").style.opacity = 0;
+          document.body.classList.remove("lk");
+        }, 2000);
+        setTimeout(() => $("#bk").remove(), 2900);
+        await sl(1900);
+        const q = $$("#p1 .h");
+        const sh = (...a) =>
+          a.forEach((i) => q[i] && q[i].classList.remove("h"));
+        sh(0, 1, 2);
+        await sl(500);
+        await ty($("#gn"), "Dr. Junaid Malik");
+        sh(3);
+        await sl(400);
+        sh(4);
+        await sl(300);
+        await ty($("#bn"), "Saima Zafar");
+        sh(5, 6);
+        await sl(500);
+        sh(7);
+      };
+    </script>
+    <style>
+      body #p1 h1 {
+        text-shadow: 0 0 18px rgba(232, 208, 138, 0.45);
+      }
+      body #p1:after {
+        content: "";
+        position: absolute;
+        inset: 90px 20px 32px;
+        border: 1px solid rgba(232, 208, 138, 0.22);
+        border-radius: 50% 50% 34px 34px/30% 30% 34px 34px;
+        pointer-events: none;
+      }
+      section > h2:after {
+        content: "❦";
+        display: block;
+        font-size: 15px;
+        line-height: 1.4;
+        color: var(--g);
+      }
+      .bt:focus-visible {
+        outline: 2px solid var(--g);
+        outline-offset: 3px;
+      }
+      @media (max-height: 700px) {
+        body #p1 .iv {
+          margin-top: 1svh;
+        }
+        body #p1 .sc2 {
+          display: none;
+        }
+      }
+    </style>
+    <script>
+      (() => {
+        /* Walima ki details yahan quotes ke andar bharein */
+        const W = { date: "", time: "", venue: "" };
+
+        document
+          .querySelector("#p1 .am + h1 + .sm")
+          .insertAdjacentHTML(
+            "beforeend",
+            '<br><span style="letter-spacing:.08em;font-size:12px">Granddaughter of Late Mr. Basheer Mohammed</span>',
+          );
+
+        const info =
+          [W.date, W.time, W.venue].filter(Boolean).join("<br>") ||
+          "Date, time and venue to follow";
+        document.querySelector("#rp").insertAdjacentHTML(
+          "beforebegin",
+          `<section><h2>Walima</h2><p class="sub">Join us for the wedding feast</p>
+  <div class="rc"><p class="pf" style="font-size:20px;color:#fff1c8">Dr. Junaid Malik &amp; Saima Zafar</p>
+  <p style="margin-top:12px">${info}</p></div></section>`,
+        );
+      })();
+    </script>
+
+    <style>
+      section:not(#p1) {
+        padding-top: 72px;
+      }
+      h2 {
+        font:
+          400 42px/1.2 "Great Vibes",
+          "Playfair Display",
+          cursive;
+      }
+      section > h2:after {
+        content: "";
+        width: 120px;
+        height: 9px;
+        margin: 6px auto 4px;
+        background:
+          linear-gradient(
+              45deg,
+              transparent 35%,
+              var(--g) 35% 65%,
+              transparent 65%
+            )
+            center/9px 9px no-repeat,
+          linear-gradient(
+              90deg,
+              transparent,
+              var(--g) 40%,
+              transparent 44% 56%,
+              var(--g) 60%,
+              transparent
+            )
+            center/100% 1px no-repeat;
+      }
+      body {
+        background:
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 4L40 22 22 40 4 22Z' fill='none' stroke='%23c9a24b' stroke-opacity='.16'/%3E%3C/svg%3E"),
+          linear-gradient(#fbf3e9, #f8e6df 50%, #fbf3e9);
+      }
+      .cd {
+        border-radius: 150px 150px 18px 18px;
+        border: 2px solid var(--g);
+      }
+      .cd .tx,
+      .cd.cp .tx {
+        background: linear-gradient(transparent, rgba(35, 5, 12, 0.92) 30%);
+        color: #f6e7d3;
+        text-align: center;
+        padding: 40px 16px 22px;
+      }
+      .tx .ic {
+        display: none;
+      }
+      .tx h3 {
+        font:
+          400 34px/1.2 "Great Vibes",
+          cursive;
+        color: var(--g2);
+      }
+      .dc {
+        justify-content: center;
+      }
+      .rc {
+        border-radius: 120px 120px 20px 20px;
+        padding-top: 58px;
+      }
+      .rc:before {
+        border-radius: 112px 112px 14px 14px;
+      }
+      #cd {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 9px 18px;
+        border-radius: 30px;
+        background: var(--w);
+        color: var(--g2);
+        font-variant-numeric: tabular-nums;
+      }
+      .bt {
+        min-height: 42px;
+        line-height: 20px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .rw img,
+        .gw img {
+          animation: none;
+        }
+      }
+    </style>
+    <script>
+      (() => {
+        /* cartoon scenes ki jagah mehraab + Urdu calligraphy */
+        const petals = [...Array(12)]
+          .map(
+            (_, i) =>
+              `<ellipse cx="150" cy="103" rx="11" ry="38" transform="rotate(${i * 30} 150 150)"/>`,
+          )
+          .join("");
+        const art = (
+          bg,
+          word,
+        ) => `<svg viewBox="0 0 300 410" preserveAspectRatio="xMidYMid slice">
+<rect width="300" height="410" fill="${bg}"/>
+<g fill="none" stroke="#e8d08a">
+<path d="M28 410V165C28 92 100 78 150 24C200 78 272 92 272 165V410" stroke-width="2.5"/>
+<path d="M40 410V170C40 104 106 90 150 42C194 90 260 104 260 170V410" opacity=".5"/>
+<g opacity=".28">${petals}</g><circle cx="150" cy="150" r="66" stroke-dasharray="2 5"/></g>
+<text x="150" y="172" text-anchor="middle" font-family="Amiri,serif" font-size="56" fill="#f6e7d3">${word}</text></svg>`;
+        const fill = (sel, list) =>
+          document
+            .querySelectorAll(sel + " .sc")
+            .forEach((el, i) => (el.innerHTML = art(...list[i])));
+        fill("#c1", [
+          ["#6e1f2f", "بارات"],
+          ["#7a4a12", "دعوت"],
+          ["#4a0e1b", "نکاح"],
+          ["#7d2a45", "رخصتی"],
+        ]);
+        fill("#c2", [
+          ["#6e1f2f", "آغاز"],
+          ["#33285c", "وعدہ"],
+          ["#1f4a3a", "دعا"],
+          ["#7a4a12", "خوشیاں"],
+          ["#4a0e1b", "ہمسفر"],
+        ]);
+      })();
+    </script>
+    <style>
+      body #p1 {
+        height: auto;
+        min-height: 100svh;
+      }
+    </style>
+    <script>
+      (() => {
+        const q = (s, r = document) => r.querySelector(s);
+        const venue =
+          "Royal Dream The Banquet, Near Ahsaan Family Restaurant, Bhoor Garhi Road, Masuri, Dasna (Ghaziabad)";
+        const date = "Thursday, 31 December 2026";
+        const sub = (t) =>
+          `<span style="letter-spacing:.08em;font-size:12px">${t}</span>`;
+
+        document.title = "Dr. Junaid Malik & Saima Zafar – Dawat-e-Walima";
+
+        /* page 2: naam aur parivaar */
+        q("#dl").innerHTML =
+          "SON OF Mr. NAIMUDDIN<br>" +
+          sub("Grandson of Haji Mehar Ilahi<br>R/o Dasna (Ghaziabad)");
+        q("#p1 .am + h1 + .sm").innerHTML =
+          "DAUGHTER OF<br>" +
+          sub(
+            "Mr. &amp; Mrs. Mohd. Zafar<br>(Granddaughter of Late Mr. Basheer Mohammad)<br>R/o Shahjamal, Teli Pada, Aligarh",
+          );
+
+        /* Save the date */
+        const sm = document.querySelectorAll("#pp .sm");
+        sm[0].textContent = "THURSDAY";
+        sm[1].textContent = "7:00 PM";
+        q("#pp b").textContent = "31";
+
+        /* page 3: Dawat-e-Walima */
+        q("#fs h2").textContent = "Dawat-e-Walima";
+        q("#fs .sub").textContent = date + " · swipe for timings";
+        const cards = [...q("#c1").children];
+        cards.slice(2).forEach((c) => c.remove());
+        [
+          ["Arrival", "7:00 PM", "استقبال"],
+          ["Dinner", "8:00 PM", "دعوت"],
+        ].forEach(([title, time, word], i) => {
+          const c = cards[i];
+          q("h3", c).textContent = title;
+          q(".tx p", c).innerHTML =
+            `${date}<br>${time}<br>Royal Dream The Banquet`;
+          q(".dc", c).textContent = "Dawat-e-Walima";
+          const t = q(".sc text", c);
+          if (t) t.textContent = word;
+        });
+        car(q("#c1"), q("#d1"));
+
+        /* venue, map, calendar, countdown */
+        CF.addr = venue;
+        CF.when = new Date("2026-12-31T19:00:00+05:30");
+        const e = encodeURIComponent(venue);
+        q("#lc .sub").textContent = venue;
+        q("#mp").href = "https://www.google.com/maps/search/?api=1&query=" + e;
+        q("#dr").href =
+          "https://www.google.com/maps/dir/?api=1&destination=" + e;
+        q("#cal").href =
+          "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" +
+          encodeURIComponent("Dawat-e-Walima: Dr. Junaid Malik & Saima Zafar") +
+          "&dates=20261231T133000Z/20261231T173000Z&location=" +
+          e;
+
+        /* pehle wala alag Walima box hata do */
+        const old = q("#rp").previousElementSibling;
+        if (old && !old.id) old.remove();
+      })();
+    </script>
+  </body>
+</html>
