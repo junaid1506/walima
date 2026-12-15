@@ -8,7 +8,7 @@
     />
     <title>Dr. Junaid Malik & Saima Zafar – Walima Invitation</title>
     <link
-      rel="stylesheet "
+      rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Amiri&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
     />
     <style>
@@ -1843,6 +1843,80 @@
         /* pehle wala alag Walima box hata do */
         const old = q("#rp").previousElementSibling;
         if (old && !old.id) old.remove();
+      })();
+    </script>
+    <style>
+      .ct {
+        width: min(86vw, 340px);
+        margin: 28px auto 0;
+        padding: 24px 18px 14px;
+        border: 1px solid var(--g);
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.6);
+        box-shadow: 0 10px 22px rgba(110, 31, 47, 0.14);
+        text-align: left;
+      }
+      .ct h3 {
+        font:
+          400 32px/1.2 "Great Vibes",
+          "Playfair Display",
+          cursive;
+        text-align: center;
+        color: var(--w);
+      }
+      .ct small {
+        display: block;
+        text-align: center;
+        font-size: 10.5px;
+        letter-spacing: 0.18em;
+        opacity: 0.7;
+        margin: 2px 0 10px;
+      }
+      .ct a {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 4px;
+        color: var(--w);
+        text-decoration: none;
+        border-bottom: 1px dashed rgba(201, 162, 75, 0.7);
+      }
+      .ct a:last-child {
+        border-bottom: 0;
+      }
+      .ct b {
+        font-weight: 500;
+        font-size: 13px;
+      }
+      .ct span {
+        font-size: 12.5px;
+        letter-spacing: 0.05em;
+        font-variant-numeric: tabular-nums;
+        color: #8a2a3d;
+      }
+    </style>
+    <script>
+      (() => {
+        /* link preview/tab title: Wedding -> Baraat (Walima file mein pehle se Walima hai) */
+        document.title = document.title.replace("Wedding", "Baraat");
+
+        const C = [
+          ["Naimuddin Malik", "9311879393"],
+          ["Fahimuddin Malik", "9971491160"],
+          ["Irfan Malik", "9899653150"],
+          ["Ikram Malik", "9350307229"],
+          ["Shakeel Malik", "8800803938"],
+          ["Kafeel Malik", "9311354565"],
+          ["Dr. Shakir Malik", "9899354565"],
+          ["Er. Rashid Malik", "9718142868"],
+        ];
+        const f = document.querySelector("footer");
+        f.querySelectorAll('a.bt[href^="tel:"]').forEach((a) => a.remove());
+        f.insertAdjacentHTML(
+          "beforeend",
+          `<div class="ct h rv"><h3>Contact</h3><small>FOR ANY QUERY</small>${C.map(([n, t]) => `<a href="tel:${t}"><b>${n}</b><span>${t}</span></a>`).join("")}</div>`,
+        );
       })();
     </script>
   </body>
