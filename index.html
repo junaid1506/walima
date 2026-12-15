@@ -1919,5 +1919,38 @@
         );
       })();
     </script>
+    <style>
+/* Rang badalne ho to sirf ye 4 line badlein */
+:root{--w:#0f4a3c;--g:#c9a24b;--g2:#ecd9a0;--iv:#f7f5ec}
+html,#ld{background:#e9f1e8}
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 4L40 22 22 40 4 22Z' fill='none' stroke='%23c9a24b' stroke-opacity='.18'/%3E%3C/svg%3E"),linear-gradient(#f6f8f0,#e7f0e6 50%,#f6f8f0)}
+#bk{background:radial-gradient(ellipse at 50% 52%,#115243,#082f26 62%,#03140f)}
+.cur{background:repeating-linear-gradient(90deg,#052a21 0,#1b6b57 8%,#07352a 16%)}
+body #p1{background:radial-gradient(ellipse at 50% 45%,#13594a,#0b3a30 60%,#04201a)}
+.rc{background:radial-gradient(circle at 30% 15%,#1b6b57,#0f4a3c 60%,#082f26)}
+.cd .tx,.cd.cp .tx{background:linear-gradient(transparent,rgba(4,28,22,.92) 30%)}
+.tw:after{background:repeating-linear-gradient(90deg,#0f4a3c 0 2px,#c9a24b 2px 4px)}
+.dt i{background:#bcd3c6}
+.ct span{color:#1b6b57}
+.rt{stroke:#0f4a3c}
+.pn path{fill:#1b6b57}
+#mp circle[fill="#6e1f2f"],.em circle[fill="#6e1f2f"]{fill:#0f4a3c}
+</style>
+<script>
+(()=>{
+/* roses: pink/red ki jagah champagne aur gold */
+const nP=rose(220,'#e9b99a','#fff0e2'),nW=rose(220,'#b8893a','#f3dc9a');
+document.querySelectorAll('img').forEach(i=>{
+ const s=i.getAttribute('src');
+ if(s===RP)i.src=nP;else if(s===RW)i.src=nW;
+});
+/* card scenes ke rang */
+const paint=(sel,cols)=>document.querySelectorAll(sel+' .sc').forEach((el,i)=>{
+ const r=el.querySelector('rect');if(r&&cols[i])r.setAttribute('fill',cols[i]);
+});
+paint('#c1',['#0f4a3c','#1a5c4a']);
+paint('#c2',['#0f4a3c','#1f5a6b','#1f4a3a','#8a6a1a','#0b3a30']);
+})();
+</script>
   </body>
 </html>
